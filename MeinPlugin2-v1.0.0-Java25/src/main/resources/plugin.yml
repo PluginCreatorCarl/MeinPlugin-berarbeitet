@@ -1,0 +1,285 @@
+name: MeinPlugin2
+version: 1.0.0
+main: de.meinserver.plugin.MeinPlugin
+api-version: '1.21'
+author: MeinServer Team
+description: Modulares All-in-One Minecraft Server-Plugin (Paper/Spigot, Java 25).
+
+commands:
+  rank:
+    description: Verwaltet Ränge und weist sie Spielern zu.
+    usage: /rank <create|set|color|list|info> ...
+    aliases: [rang, ranks]
+    permission: meinplugin.rank
+  claim:
+    description: Claimt den aktuellen Chunk.
+    usage: /claim
+    permission: meinplugin.claim
+  unclaim:
+    description: Gibt den aktuellen Claim wieder frei.
+    usage: /unclaim
+    permission: meinplugin.unclaim
+  hat:
+    description: Setzt das Item in deiner Hand als Hut auf.
+    usage: /hat
+    permission: meinplugin.hat
+  trash:
+    description: Öffnet einen Mülleimer zum Löschen von Items.
+    usage: /trash
+    aliases: [muell, müll]
+    permission: meinplugin.trash
+  feed:
+    description: Füllt deinen Hunger und die Sättigung auf.
+    usage: /feed [spieler]
+    permission: meinplugin.feed
+  lay:
+    description: Lässt dich auf den Boden legen.
+    usage: /lay
+    permission: meinplugin.lay
+  heal:
+    description: Heilt dich oder einen anderen Spieler.
+    usage: /heal [spieler]
+    permission: meinplugin.heal
+  nv:
+    description: Schaltet Nachtsicht um.
+    usage: /nv
+    aliases: [nightvision]
+    permission: meinplugin.nv
+  back:
+    description: Teleportiert dich zu deinem letzten Standort oder Todesort zurück.
+    usage: /back
+    permission: meinplugin.back
+  near:
+    description: Zeigt Spieler in deiner Nähe an.
+    usage: /near [radius]
+    permission: meinplugin.near
+  repair:
+    description: Repariert das Item in deiner Hand.
+    usage: /repair
+    permission: meinplugin.repair
+  kopf:
+    description: Gibt dir den Kopf eines Spielers.
+    usage: /kopf <spieler>
+    aliases: [skull]
+    permission: meinplugin.kopf
+  glow:
+    description: Schaltet den Leuchteffekt um.
+    usage: /glow
+    permission: meinplugin.glow
+  raenge:
+    description: Öffnet die grafische Rang-Übersicht.
+    usage: /raenge
+    aliases: [ränge]
+    permission: meinplugin.raenge
+  trade:
+    description: Startet oder akzeptiert einen sicheren Item-Handel.
+    usage: /trade <spieler|accept>
+    permission: meinplugin.trade
+  belohnung:
+    description: Holt deine tägliche Belohnung ab.
+    usage: /belohnung
+    aliases: [daily]
+    permission: meinplugin.belohnung
+  sit:
+    description: Lässt dich auf den Block unter dir setzen.
+    usage: /sit
+    permission: meinplugin.sit
+  sethome:
+    description: Setzt einen Home-Punkt an deiner Position.
+    usage: /sethome [name]
+    permission: meinplugin.home
+  home:
+    description: Teleportiert dich zu deinem Home-Punkt.
+    usage: /home [name]
+    permission: meinplugin.home
+  tpa:
+    description: Sendet eine Teleport-Anfrage an einen Spieler.
+    usage: /tpa <spieler>
+    permission: meinplugin.tpa
+  tpaccept:
+    description: Nimmt eine eingehende Teleport-Anfrage an.
+    usage: /tpaccept
+    permission: meinplugin.tpaccept
+  shop:
+    description: Öffnet den Server-Shop.
+    usage: /shop
+    permission: meinplugin.shop
+  spielzeit:
+    description: Zeigt deine Spielzeit oder die eines anderen Spielers an.
+    usage: /spielzeit [spieler]
+    aliases: [playtime]
+    permission: meinplugin.spielzeit
+  zone:
+    description: Verwaltet geschützte Server-Zonen.
+    usage: /zone <create|list|delete> ...
+    permission: meinplugin.zone
+  anticheat:
+    description: Schaltet das einfache AntiCheat-System um.
+    usage: /anticheat [on|off|status]
+    permission: meinplugin.anticheat
+  auszeit:
+    description: Schickt einen Spieler in eine zeitliche Auszeit.
+    usage: /auszeit <spieler> [minuten]
+    permission: meinplugin.auszeit
+  lookup:
+    description: Zeigt Informationen über einen Spieler an.
+    usage: /lookup <spieler>
+    permission: meinplugin.lookup
+  teamlog:
+    description: Zeigt das Protokoll aller Team-Aktionen an.
+    usage: /teamlog [spieler]
+    permission: meinplugin.teamlog
+  ideen:
+    description: Reicht eine Idee ein oder zeigt Ideen an.
+    usage: /ideen [text|list]
+    permission: meinplugin.ideen
+  melden:
+    description: Meldet einen Spieler oder ein Problem an das Team.
+    usage: /melden <grund|list>
+    aliases: [report]
+    permission: meinplugin.melden
+  vanish:
+    description: Schaltet den Unsichtbarkeitsmodus um.
+    usage: /vanish [spieler]
+    aliases: [v]
+    permission: meinplugin.vanish
+  fly:
+    description: Schaltet den Flugmodus um.
+    usage: /fly [spieler]
+    permission: meinplugin.fly
+  invsee:
+    description: Öffnet das Inventar eines anderen Spielers.
+    usage: /invsee <spieler>
+    permission: meinplugin.invsee
+  ecsee:
+    description: Öffnet die Endertruhe eines anderen Spielers.
+    usage: /ecsee <spieler>
+    permission: meinplugin.ecsee
+  tc:
+    description: Sendet eine Nachricht im internen Team-Chat.
+    usage: /tc <nachricht>
+    aliases: [teamchat]
+    permission: meinplugin.tc
+  befehle:
+    description: Öffnet die übersichtliche Befehlsliste.
+    usage: /befehle
+    aliases: [hilfe, commands]
+    permission: meinplugin.befehle
+  adminpanel:
+    description: Öffnet das grafische Ingame-Admin-Panel.
+    usage: /adminpanel
+    aliases: [ap]
+    permission: meinplugin.adminpanel
+
+permissions:
+  meinplugin.rank:
+    description: Erlaubt das Verwalten von Rängen.
+    default: op
+  meinplugin.claim:
+    description: Erlaubt das Claimen von Chunks.
+    default: true
+  meinplugin.unclaim:
+    description: Erlaubt das Freigeben von Claims.
+    default: true
+  meinplugin.hat:
+    description: Erlaubt den /hat-Befehl.
+    default: true
+  meinplugin.trash:
+    description: Erlaubt den /trash-Befehl.
+    default: true
+  meinplugin.feed:
+    description: Erlaubt den /feed-Befehl.
+    default: op
+  meinplugin.lay:
+    description: Erlaubt den /lay-Befehl.
+    default: true
+  meinplugin.heal:
+    description: Erlaubt den /heal-Befehl.
+    default: op
+  meinplugin.nv:
+    description: Erlaubt den /nv-Befehl.
+    default: true
+  meinplugin.back:
+    description: Erlaubt den /back-Befehl.
+    default: true
+  meinplugin.near:
+    description: Erlaubt den /near-Befehl.
+    default: true
+  meinplugin.repair:
+    description: Erlaubt den /repair-Befehl.
+    default: op
+  meinplugin.kopf:
+    description: Erlaubt den /kopf-Befehl.
+    default: op
+  meinplugin.glow:
+    description: Erlaubt den /glow-Befehl.
+    default: true
+  meinplugin.raenge:
+    description: Erlaubt das Öffnen der Rang-Übersicht.
+    default: true
+  meinplugin.trade:
+    description: Erlaubt den Spieler-Handel.
+    default: true
+  meinplugin.belohnung:
+    description: Erlaubt das Abholen der täglichen Belohnung.
+    default: true
+  meinplugin.sit:
+    description: Erlaubt das Hinsetzen per /sit.
+    default: true
+  meinplugin.home:
+    description: Erlaubt /sethome und /home.
+    default: true
+  meinplugin.tpa:
+    description: Erlaubt das Senden von Teleport-Anfragen.
+    default: true
+  meinplugin.tpaccept:
+    description: Erlaubt das Annehmen von Teleport-Anfragen.
+    default: true
+  meinplugin.shop:
+    description: Erlaubt das Öffnen des Server-Shops.
+    default: true
+  meinplugin.spielzeit:
+    description: Erlaubt das Abfragen der Spielzeit.
+    default: true
+  meinplugin.zone:
+    description: Erlaubt das Verwalten von Schutzzonen.
+    default: op
+  meinplugin.anticheat:
+    description: Erlaubt das Steuern des AntiCheat-Systems.
+    default: op
+  meinplugin.auszeit:
+    description: Erlaubt das Erteilen von Auszeiten.
+    default: op
+  meinplugin.lookup:
+    description: Erlaubt Spieler-Lookups.
+    default: op
+  meinplugin.teamlog:
+    description: Erlaubt den Zugriff auf das Team-Log.
+    default: op
+  meinplugin.ideen:
+    description: Erlaubt das Einreichen und Ansehen von Ideen.
+    default: true
+  meinplugin.melden:
+    description: Erlaubt das Melden von Spielern oder Fehlern.
+    default: true
+  meinplugin.vanish:
+    description: Erlaubt den Vanish-Modus.
+    default: op
+  meinplugin.fly:
+    description: Erlaubt den Flugmodus.
+    default: op
+  meinplugin.invsee:
+    description: Erlaubt das Einsehen fremder Inventare.
+    default: op
+  meinplugin.ecsee:
+    description: Erlaubt das Einsehen fremder Endertruhen.
+    default: op
+  meinplugin.tc:
+    description: Erlaubt die Nutzung des Team-Chats.
+    default: op
+  meinplugin.befehle:
+    description: Erlaubt das Öffnen der Befehlsübersicht.
+    default: true
+  meinplugin.adminpanel:
+    description: Erlaubt den Zugriff auf das Ingame-Admin-Panel.
+    default: op
